@@ -1,0 +1,5 @@
+node_modules/
+.DS_Store
+# 備份檔含有客戶資料，不可上傳
+triplicate-*.json
+income-*.csv

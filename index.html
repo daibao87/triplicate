@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- connect-src 'none'：瀏覽器會擋下所有對外連線，資料不可能被傳出去 -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'">
+  <meta name="description" content="給台灣接案者的報價單、收款追蹤與勞務報酬單工具。自動計算扣繳，資料只留在你的瀏覽器。">
+  <title>三聯單</title>
+  <link rel="icon" href="icon.svg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="#/"><img src="icon.svg" alt="" width="30" height="30">三聯單</a>
+    <nav id="menu" aria-label="主選單">
+      <a href="#/">案件</a>
+      <a href="#/pricing">定價試算</a>
+      <a href="#/net">實拿試算</a>
+      <a href="#/year">年度收入</a>
+      <a href="#/settings">設定</a>
+    </nav>
+  </header>
+  <p id="notice" role="status" hidden></p>
+  <main id="main"><noscript>這個工具需要開啟 JavaScript。</noscript></main>
+  <script src="src/rules.js"></script>
+  <script src="src/tax.js"></script>
+  <script src="src/cases.js"></script>
+  <script src="src/advice.js"></script>
+  <script src="src/dom.js"></script>
+  <script src="src/papers.js"></script>
+  <script src="src/sample.js"></script>
+  <script src="src/app.js"></script>
+</body>
+</html>

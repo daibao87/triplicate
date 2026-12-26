@@ -1,0 +1,8 @@
+{
+  "name": "triplicate",
+  "version": "1.0.0",
+  "private": true,
+  "description": "三聯單：給台灣接案者的報價單、收款追蹤與勞務報酬單工具",
+  "scripts": { "test": "node --test" },
+  "engines": { "node": ">=20" }
+}
